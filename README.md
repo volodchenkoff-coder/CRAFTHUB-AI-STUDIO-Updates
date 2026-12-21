@@ -1,0 +1,2 @@
+# CRAFTHUB-AI-STUDIO-Updates
+Open updates for CRAFTHUB AI STUDIO
