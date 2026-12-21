@@ -1,2 +1,9 @@
-# CRAFTHUB-AI-STUDIO-Updates
-Open updates for CRAFTHUB AI STUDIO
+# CRAFTHUB AI STUDIO Updates
+
+Открытые пакеты обновления для установленной CRAFTHUB AI STUDIO, Windows x64.
+
+Исходники студии лежат в закрытом репозитории. Здесь публикуются только Setup, Update и краткое описание выпуска.
+
+Разработчик: Володченков Андрей, 2026 год.
+
+CRAFTHUB AI STUDIO — локальная студия портрета, персонажа, обработки фото, короткого видео и короткометражки.
